@@ -18,7 +18,7 @@
       "ort": "Blaubeuren",
       "adresse": "Karlstraße 2",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -51,7 +51,7 @@
       "ort": "Blaubeuren",
       "adresse": "Karlstraße 53",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -84,7 +84,7 @@
       "ort": "Blaubeuren",
       "adresse": "Karlstraße 53",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -117,7 +117,7 @@
       "ort": "Gerhausen",
       "adresse": "Schulstraße 26",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -150,7 +150,7 @@
       "ort": "Gerhausen",
       "adresse": "Helfensteinerstrasse 12",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -183,7 +183,7 @@
       "ort": "Asch",
       "adresse": "Bei der Hüle 1",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -222,7 +222,7 @@
       "ort": "Beiningen",
       "adresse": "Im Eichert 3",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -261,7 +261,7 @@
       "ort": "Pappelau",
       "adresse": "Römerstraße 22",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -294,7 +294,7 @@
       "ort": "Erstetten",
       "adresse": "Schleichtalstraße 32",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -327,7 +327,7 @@
       "ort": "Seißen",
       "adresse": "Albstraße 74",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -366,7 +366,7 @@
       "ort": "Sonderbuch",
       "adresse": "Blaubeurer Str. 12",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -405,7 +405,7 @@
       "ort": "Weiler",
       "adresse": "Siedlungsstraße 1",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -438,7 +438,7 @@
       "ort": "Blaubeuren",
       "adresse": "Alberstraße 3",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -477,7 +477,7 @@
       "ort": "Seißen",
       "adresse": "Flurstraße 55",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -510,7 +510,7 @@
       "ort": "Briefwahl",
       "adresse": "-",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -549,7 +549,7 @@
       "ort": "Briefwahl",
       "adresse": "-",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -582,7 +582,7 @@
       "ort": "Briefwahl",
       "adresse": "-",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -621,7 +621,7 @@
       "ort": "Briefwahl",
       "adresse": "-",
       "counted": true,
-      "time": "10:46",
+      "time": "18:15",
       "candidates": [
         {
           "name": "Menholz",
@@ -655,5 +655,5 @@
     }
   ],
   "endErgebnis": true,
-  "fetchedAt": "2026-12-31T10:46:51.033043+00:00"
+  "fetchedAt": "2026-12-31T18:15:34.101290+00:00"
 }
